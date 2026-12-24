@@ -2,6 +2,12 @@
 
 Research package for **When can wireless federated learning meet its service budgets? Client scheduling, fairness and the limits of one-round admission** by Koffka Khan, The University of the West Indies.
 
+## Uninterrupted mobile LTE and 5G window sensitivity
+
+Run `bash continuity/run.sh verify` for numerical verification, `bash continuity/run.sh repeat` for 36 CNN runs, or `WORKERS=4 bash continuity/run.sh full` to retrain all 432. See [setup and data](continuity/README.md), the [frozen plan](continuity/plan.json), [task summaries](continuity/results/summary.csv) and [all 18 paired tests](continuity/results/paired.csv).
+
+Only 24 of 432 runs passed the base contract over 400 uninterrupted mobile rounds. None of the 18 tests identified a winner. The [fallback intervention](continuity/README_repair.md) illustrates why rejecting a single candidate can end service early. The [service replay](continuity/witness_README.md) achieved 36 of 36 base passes using current rates, four using previous rates and five with an added margin. The [5G check](windowcheck/README.md) rules out 48 of 48 cases under the original window choice and 42 under full-run averaging. All six remaining cases have offline schedules satisfying the base contract. These exploratory calculations concern the stated measurement windows and service model.
+
 ## Prospective study and service audit
 
 [All comparison decisions](prospective/Comparisons.md) · [New protocol](prospective/plan.json) · [21 paired tests](prospective/results/paired.csv) · [Data and commands](prospective/README.md) · [Verification record](prospective/verification.json)

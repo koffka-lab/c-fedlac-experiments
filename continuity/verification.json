@@ -1,0 +1,31 @@
+{
+  "experiment": "Uninterrupted mobile LTE, CPU",
+  "pre_execution_plan_commit": "80ad6445e9802816de11f299277dee006fb6704f",
+  "plan_provenance": {
+    "reference": "Reissued copy of the original plan. The commit date records republication.",
+    "original_snapshot_utc": "2026-12-24T00:25:28Z",
+    "path": "continuity/plan.json",
+    "sha256": "d91ca2b99c50e9f501f7f998485cb96a4df2994c12987bc759bab0d42e7593ea"
+  },
+  "system": "Linux",
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cpu",
+  "main_runs": 432,
+  "main_workers": 8,
+  "repeat_runs": 432,
+  "repeat_workers": "First seed across all tasks with 2 workers, remaining 11 seeds with 7 workers. One CPU thread per training process.",
+  "compare": "python -B -m continuity.report --jobs ../mobile_repeat",
+  "comparison": "All rows, final model hashes, radio mappings and complete 400-round numerical arrays identical on both executions. Same CPU environment, same cached inputs.",
+  "hash_order": "By sorted JSON filename, update SHA256 with filename bytes, NUL, JSON bytes. Then for each of fields, trace and windows in order, append field name, NUL and raw C-order NumPy array bytes from its NPZ. No ZIP metadata included.",
+  "main_sha256": "39c09a25000b09873809c2540fb9a585bc346e8c8cfa01284c1b91471592a7e3",
+  "repeat_sha256": "39c09a25000b09873809c2540fb9a585bc346e8c8cfa01284c1b91471592a7e3",
+  "verification": [
+    "bash reproduce.sh verify",
+    "bash extended/run.sh verify",
+    "bash revision.sh verify",
+    "bash prospective/run.sh verify",
+    "bash continuity/run.sh verify"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "actions": 60,
+  "alarms": 94,
+  "attempts": 387366,
+  "cap": 12,
+  "delivered": 387179,
+  "joint": 24,
+  "overdue": 187,
+  "reject": 0,
+  "rounds": 172800,
+  "runs": 432,
+  "swaps": 171,
+  "tests": 18
+}
