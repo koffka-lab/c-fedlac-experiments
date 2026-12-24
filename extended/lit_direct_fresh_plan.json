@@ -1,0 +1,35 @@
+{
+  "seeds": [
+    18301,
+    18302,
+    18303,
+    18304,
+    18305,
+    18306,
+    18307,
+    18308,
+    18309,
+    18310,
+    18311,
+    18312,
+    18313,
+    18314,
+    18315,
+    18316,
+    18317,
+    18318,
+    18319,
+    18320,
+    18321,
+    18322,
+    18323,
+    18324
+  ],
+  "design": "Independent follow-up in 24 new paired random worlds with unchanged policies, data sources, model, controls, horizon, objective and three endpoints. No adaptive stopping, tuning or pooling with old seed set.",
+  "statistics": "Enumerate all 2^24 two-sided sign flips as a Cartesian sum in 64-row blocks with threshold abs(sum) minus 1e-10. Holm across three outcomes, alpha .05. Pointwise 95% percentile intervals from 20000 paired resamples, RNG seed 2910.",
+  "original_files": {
+    "extended/lit_direct.py": "4c653f483692920a244c651b54f2c60c4d99687dc52a78a44bbb7d9c9314550c",
+    "extended/lit_direct_plan.json": "75fac3c7a8cda8222651c71befbb48ad8ddcf3475bf7f65ff7e990cac1f8c16a",
+    "extended/lit_direct_fresh.py": "77636787e77a150164d4ba8dae4bfea616d56f26fd5c94f28af5c58d9388d2fe"
+  }
+}

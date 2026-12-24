@@ -1,0 +1,30 @@
+{
+  "stack": "Linux CPU, Python 3.12.16, PyTorch 2.10.0+cpu",
+  "scope": "Independent repeat execution with the same seeds and numerical stack. Byte comparisons include job summaries, model fingerprints and per-round compressed traces.",
+  "repeat": {
+    "cnn_jobs": {
+      "matched_files": 72,
+      "sha256_of_sorted_sha256sum_lines": "02e5c73e51da99455389c5550f8f1501f7471200ce9fe8174abff473e3f584ca",
+      "mismatches": 0
+    },
+    "repair_jobs": {
+      "matched_files": 72,
+      "sha256_of_sorted_sha256sum_lines": "0232d2ff9704608b92c840486db895a285630a8c6c02817380fe6af9e0ccfdde",
+      "mismatches": 0
+    },
+    "transfer_jobs": {
+      "matched_files": 72,
+      "sha256_of_sorted_sha256sum_lines": "279f3d265b99386d8b94b7706a18788f62d95dfe414757ff3d51ec100cb49fc4",
+      "mismatches": 0
+    }
+  },
+  "other_checks": {
+    "archived_job_files_matched_to_working_outputs": 384,
+    "nonstreaming_contrasts_verified_from_run_records": 888,
+    "streaming_actor_contrasts_independently_verified": 6,
+    "initial_hu_comparisons": "lit_paired.csv",
+    "physical_service": "radio_audit.json",
+    "client_gradients": "gradient_check.json",
+    "price_controls_and_calibration": "price_audit.json"
+  }
+}

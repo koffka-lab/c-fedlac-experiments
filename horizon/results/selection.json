@@ -1,0 +1,99 @@
+{
+  "choices": {
+    "c10": 4,
+    "c100": 4,
+    "tiny": 4
+  },
+  "grid": [
+    {
+      "dataset": "c10",
+      "price": 0,
+      "passes": 3,
+      "jain": 0.7204403608279165
+    },
+    {
+      "dataset": "c10",
+      "price": 2,
+      "passes": 9,
+      "jain": 0.5163529222876234
+    },
+    {
+      "dataset": "c10",
+      "price": 4,
+      "passes": 11,
+      "jain": 0.45393759165734576
+    },
+    {
+      "dataset": "c10",
+      "price": 6,
+      "passes": 11,
+      "jain": 0.4360989333259166
+    },
+    {
+      "dataset": "c10",
+      "price": 8,
+      "passes": 9,
+      "jain": 0.3900730608515566
+    },
+    {
+      "dataset": "c100",
+      "price": 0,
+      "passes": 3,
+      "jain": 0.6251965982451667
+    },
+    {
+      "dataset": "c100",
+      "price": 2,
+      "passes": 10,
+      "jain": 0.48830933295387097
+    },
+    {
+      "dataset": "c100",
+      "price": 4,
+      "passes": 12,
+      "jain": 0.4499095435505973
+    },
+    {
+      "dataset": "c100",
+      "price": 6,
+      "passes": 12,
+      "jain": 0.4427589404685834
+    },
+    {
+      "dataset": "c100",
+      "price": 8,
+      "passes": 11,
+      "jain": 0.42362994057301
+    },
+    {
+      "dataset": "tiny",
+      "price": 0,
+      "passes": 2,
+      "jain": 0.629867786622
+    },
+    {
+      "dataset": "tiny",
+      "price": 2,
+      "passes": 9,
+      "jain": 0.4667319314710508
+    },
+    {
+      "dataset": "tiny",
+      "price": 4,
+      "passes": 11,
+      "jain": 0.43200523626999177
+    },
+    {
+      "dataset": "tiny",
+      "price": 6,
+      "passes": 10,
+      "jain": 0.41403574135608334
+    },
+    {
+      "dataset": "tiny",
+      "price": 8,
+      "passes": 9,
+      "jain": 0.4099919943592281
+    }
+  ]
+}

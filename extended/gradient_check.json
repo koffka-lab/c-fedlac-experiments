@@ -1,0 +1,20 @@
+{
+  "c10": {
+    "trials": 72,
+    "max_relative_l2_gradient": 5.447602734829621e-07,
+    "max_abs_gradient": 1.7136335372924805e-07,
+    "max_abs_weight": 2.384185791015625e-07
+  },
+  "c100": {
+    "trials": 72,
+    "max_relative_l2_gradient": 6.636075525654038e-07,
+    "max_abs_gradient": 1.0989606380462646e-07,
+    "max_abs_weight": 2.384185791015625e-07
+  },
+  "tiny": {
+    "trials": 72,
+    "max_relative_l2_gradient": 7.24406767354362e-07,
+    "max_abs_gradient": 1.0617077350616455e-07,
+    "max_abs_weight": 2.384185791015625e-07
+  }
+}

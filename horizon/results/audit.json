@@ -1,0 +1,10 @@
+{
+  "new_trainings": 288,
+  "rounds": 82800,
+  "attempts": 470148,
+  "successful_returns": 470113,
+  "rows_400": 180,
+  "new_paired_contrasts": 96,
+  "plan_sha256": "da975ff7be756867b5e05db976c604c797940f3834d1d97574f1af55c09f4742",
+  "scope": "Recomputed radio and battery outcomes from proposal masks and seeds. Verified trace digests, calibration choices and paired probabilities. No re-training in this audit."
+}

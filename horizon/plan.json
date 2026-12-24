@@ -1,0 +1,74 @@
+{
+  "aim": "Longer CNN training and energy price transfer on fresh paired seeds. Exploratory design after the archived short-run results. All tasks use the same protocol.",
+  "datasets": [
+    "c10",
+    "c100",
+    "tiny"
+  ],
+  "dev": [
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109,
+    9110,
+    9111,
+    9112
+  ],
+  "prices": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "development": "100 rounds. Reuse NoDual for zero and Fixed6 for six. Select per task by extended joint count then mean Jain then lower price. Do not use accuracy.",
+  "test": [
+    21101,
+    21102,
+    21103,
+    21104,
+    21105,
+    21106,
+    21107,
+    21108,
+    21109,
+    21110,
+    21111,
+    21112
+  ],
+  "rounds": 400,
+  "resource": "3.75 J mean, joint requires five budgets, 2000 returns, no failures, and extra mean cap. Also show original endpoint before additional cap. No battery reset. Four consecutive 100-block assignments with seeds s + 1000000*j, j=0..3. Previous block forecast carries over.",
+  "arms": [
+    "C-FedLAC",
+    "Rotation",
+    "Feedback",
+    "Fixed6",
+    "Calibrated"
+  ],
+  "statistics": "Reference Feedback. Two-sided exact sign flips across 12 paired simulation seeds for each task. Holm across four contrasts for each task and outcome. Also report simultaneous sensitivity across 12 task-comparator contrasts by outcome. No pooling seed replicates across datasets. If Calibrated is Fixed6 the two labels share an execution. Use initial learning rule with cosine stretched to 400 rounds.",
+  "metrics": [
+    "joint",
+    "base_joint",
+    "accuracy",
+    "testloss",
+    "energy",
+    "jain",
+    "goodput",
+    "miss"
+  ],
+  "sources": {
+    "experiment.py": "e616174fa3c8f80beacdf10b67096391650e03be0a2cf2b432c2ff8478f8ba75",
+    "protocol.json": "e23958a3f5dd9a8c6e29fc6048d83d5144daab29b6f36bcfd9906163badd4c99",
+    "extended/radio.py": "ad195334f17f8d5346f25a98582b5bc64a09ee63374770ddf104391d0dff5034",
+    "extended/replay.py": "fbfeba83d5c7ab98f89d96dcc549c95ac910a673fe19c6a85a15acf5465314c0",
+    "extended/net.py": "f33688aea61d385ff56d94cd01a14bb44c90e3454afcbc62d5af7dbb6c4e2bca",
+    "extended/pressure.py": "2f4570ac1ac92c55b77dbeee7fc3198b09c38dc04fa72b4fdc688c830f8aeaa4",
+    "extended/radio_audit.py": "a2f25e14d662b327bb1b162e65d0f9a0116e2211b0e8b0297874d0707f984a43",
+    "extended/results/transfer_runs.csv": "e76117fd69db8e7e2276817cb2712aeb32ff45d47b8e7597256040f7bbb394d0"
+  }
+}

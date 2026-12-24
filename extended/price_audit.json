@@ -1,0 +1,99 @@
+{
+  "jobs": 36,
+  "rows": 648,
+  "reruns": 504,
+  "unchanged_controls": 72,
+  "round_replays": 50400,
+  "repeated_controls": 144,
+  "equal_control_models": 36,
+  "equal_control_schedules": 36,
+  "nominal_rows": 648,
+  "extended_passes": 480,
+  "methods": [
+    "Feedback",
+    "Fixed2",
+    "Fixed6",
+    "NoDual",
+    "C-FedLAC",
+    "ScoreOnly"
+  ],
+  "targets": [
+    7.5,
+    9.0,
+    10.5
+  ],
+  "joint_by_target": [
+    [
+      36,
+      7,
+      36,
+      0,
+      0,
+      9
+    ],
+    [
+      36,
+      36,
+      36,
+      16,
+      16,
+      36
+    ],
+    [
+      36,
+      36,
+      36,
+      36,
+      36,
+      36
+    ]
+  ],
+  "calibration": [
+    {
+      "dataset": "c10",
+      "chosen": [
+        0.625,
+        0.125,
+        0.0
+      ],
+      "joint": [
+        12,
+        12,
+        12
+      ],
+      "zero_price_identities": 12,
+      "reruns": 72
+    },
+    {
+      "dataset": "c100",
+      "chosen": [
+        0.5,
+        0.125,
+        0.0
+      ],
+      "joint": [
+        12,
+        11,
+        12
+      ],
+      "zero_price_identities": 12,
+      "reruns": 72
+    },
+    {
+      "dataset": "tiny",
+      "chosen": [
+        0.625,
+        0.25,
+        0.0
+      ],
+      "joint": [
+        12,
+        12,
+        12
+      ],
+      "zero_price_identities": 12,
+      "reruns": 72
+    }
+  ],
+  "status": "PASS"
+}

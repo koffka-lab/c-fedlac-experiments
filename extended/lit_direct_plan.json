@@ -1,0 +1,39 @@
+{
+  "analysis": "Exploratory paired extension after examining the earlier three policies. No retuning for this comparison.",
+  "seeds": [
+    17301,
+    17302,
+    17303,
+    17304,
+    17305,
+    17306,
+    17307,
+    17308,
+    17309,
+    17310,
+    17311,
+    17312
+  ],
+  "reference": "HuAlgorithm1",
+  "arm": "ActorOnHu",
+  "allocation": "Use the streaming study's clock eligibility, minimum-share pruning, P3 bandwidth allocation, transmission power, local SGD and queue control unaltered.",
+  "decision": "Three requests, one pass, four ranked prefixes restricted to clock-eligible clients. Rotate a three-client window by three positions around a seeded permutation of all 25 clients.",
+  "features": "Normalized last successful local loss, requests and successful-return histories, speed based on surrogate transmission plus minimum compute time. Equal stream sizes. Predict energy from Hu clocks and surrogate airtime. Use 25 per-device energy prices, target 0.8 J on 1 J allowance. Original actor learning rates and initialization.",
+  "reward": "Use the original clipped gain and resource coefficients. Compute before/after gain on returned minibatches. No reward access to the 10000 test images.",
+  "metrics": [
+    "accuracy",
+    "delivered",
+    "joules_per_round"
+  ],
+  "inference": "Paired means, two-sided exact sign flips and Holm over the three new tests at 0.05. Report a second correction across all nine Hu contrasts as a sensitivity check.",
+  "original_files": {
+    "experiment.py": "e616174fa3c8f80beacdf10b67096391650e03be0a2cf2b432c2ff8478f8ba75",
+    "protocol.json": "e23958a3f5dd9a8c6e29fc6048d83d5144daab29b6f36bcfd9906163badd4c99",
+    "extended/lit.py": "623871d325b9246347040b2142d80d7b73ce45e213f91f616ff82bb2d74f5060",
+    "extended/lit_resource.py": "e18869fec15eb25bb9c3ea139450d368c9b4d72eaaa6bcdcf6d5435ac09d5578",
+    "extended/net.py": "f33688aea61d385ff56d94cd01a14bb44c90e3454afcbc62d5af7dbb6c4e2bca",
+    "extended/lit_rounds.csv": "2632f6b7c833ffaaf28ac4431255e2e7fd207941e5201f6c23f05820732852a1",
+    "extended/lit_runs.csv": "143e8491b79d4feca199f9daa52eac36ba3450f29a2b994f558f7a3f179136ec",
+    "extended/lit_paired.csv": "45687ce58ec4361a4d40e44acd4258becb06166a19280f15c07a568fb1d87993"
+  }
+}

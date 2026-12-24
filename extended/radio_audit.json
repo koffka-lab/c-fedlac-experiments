@@ -1,0 +1,33 @@
+{
+  "absolute_tolerance": 1e-10,
+  "counts": {
+    "attempts": 311988,
+    "failed_rounds": 35,
+    "fallbacks": 14437,
+    "five": 506,
+    "idle": 9202,
+    "joint": 479,
+    "returns": 311953,
+    "rounds": 61200,
+    "trajectories": 612
+  },
+  "detected_mutations": [
+    "traffic",
+    "excess",
+    "energy",
+    "exposure",
+    "credit",
+    "max_delay",
+    "selected_bits",
+    "success_bits",
+    "jain",
+    "dual_l1",
+    "backup",
+    "joint",
+    "five"
+  ],
+  "lte_members_sha256": "eec5d2149df56fa2ac9369217c4ba53979d31ea386861edac6f231ebaa3c7272",
+  "pilot": false,
+  "scope": "Conditional replay of guard, fallback, LTE service, costs, dual prices and targets. Does not reconstruct rankings, train CNNs or validate predictive accuracy.",
+  "status": "PASS"
+}

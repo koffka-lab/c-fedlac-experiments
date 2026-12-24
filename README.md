@@ -2,9 +2,31 @@
 
 Research package for **When can wireless federated learning meet its service budgets? Client scheduling, fairness and the limits of one-round admission** by Koffka Khan, The University of the West Indies.
 
-[Comparison tables](Comparisons.md) · [Outcome by comparator](results/winners.csv) · [Paired inference](results/paired.csv) · [Run table](results/runs.csv) · [Independent audit](results/audit.json)
+## Results and reproduction
 
-## What was run
+[New experiments and commands](horizon/README.md) · [Baseline comparisons](extended/Comparisons.md) · [Age audit](age/summary.json) · [Service recovery](age/recovery.csv) · [Score comparisons](score/reward.csv)
+
+A per-round age rule can reject a schedule that could meet the original mean limit. A finite test distinguishes the two requirements. In six selected stalls, keeping the first 11 rounds unchanged and switching to oldest-first service recovered 623 updates in each run. A further paired test on fresh seeds changes only the age check on the existing fallback. See [all 216 runs](safety/results/runs.csv), [the adjusted tests](safety/results/paired.csv) and [the figure](safety/fallback.pdf).
+
+The [longer study](horizon/results/runs.csv) extends end-to-end training to 400 rounds. Under an additional mean cap of 3.75 J, adaptive pricing passes 29 of 36 cases, a calibrated constant passes 25, and the original actor passes 12. The paired comparisons of the two pricing strategies are inconclusive. Rotation gives the highest average accuracy on each task and passes the added energy limit in zero runs. See [all 96 contrasts](horizon/results/paired.csv).
+
+### Rebuild the complete study
+
+Follow the [CPU environment instructions](extended/README.md). Run all three commands from the project root. They cover the initial study, the CNN and price experiments, then the age and longer-horizon studies. Replace verify with full for independent input acquisition and retraining. Use a clean checkout. The scripts leave their temporary directories available for inspection.
+
+```bash
+bash reproduce.sh verify
+bash extended/run.sh verify
+bash revision.sh verify
+```
+
+The [original public package](https://github.com/koffka-lab/c-fedlac-experiments/tree/9fb3a89810b5c9d99c441f44a0525ffa9df2b261) has 65 files. This revision also includes the earlier extension and the new replication studies. Raw images, third-party selector sources and trace archives are acquired from their original providers. No credentials, local model checkpoints or private research files are needed.
+
+### Initial results
+
+[Initial comparisons](Comparisons.md) · [Per-policy outcomes](results/winners.csv) · [Paired tests](results/paired.csv) · [Run table](results/runs.csv) · [Independent audit](results/audit.json) · [Initial full rerun](Reproduction.json)
+
+## Initial study
 
 This is a revised CPU experiment with a new simulator, classifier, admission rule, proof and statistical protocol. It replaces the earlier GPU evidence for the scientific claims made in this study. The old experiments have different traffic definitions, target metrics, workloads and learned models. Their success rates cannot be subtracted from these results to estimate improvement.
 
@@ -14,7 +36,7 @@ The nominal endpoint combines all five mean limits, at least 500 successful clie
 
 The primary run grid and its source checksums are in protocol.json and frozen.sha256. One exploratory pilot used seed 6000 before the grid was fixed. Post-protocol tests cover packet size, continuation and the small-pool allocation frontier. The packet experiment uses the original seeds. The continuation experiment also evaluates seeds 8101–8112. The 612 continuation runs include 36 repeated controls.
 
-## Reproduction
+## Reproducing the initial study
 
 Run these commands from this directory on a Linux CPU with Python 3.12.16. Data downloads require internet access. No GPU, server account, pretrained weights, external API or private inputs are needed.
 

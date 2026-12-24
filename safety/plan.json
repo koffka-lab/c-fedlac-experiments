@@ -1,0 +1,42 @@
+{
+  "seeds": [
+    23101,
+    23102,
+    23103,
+    23104,
+    23105,
+    23106,
+    23107,
+    23108,
+    23109,
+    23110,
+    23111,
+    23112
+  ],
+  "datasets": [
+    "c10",
+    "c100",
+    "tiny"
+  ],
+  "methods": [
+    "C-FedLAC",
+    "ELCS",
+    "FedCSGreedy"
+  ],
+  "reference": "original LTE replay",
+  "test": "Age-only relaxation of the veto on the same oldest-first backup. This exploratory comparison selects two previously high-idle policies and one low-idle control. Paired differences are intervention minus original. Primary outcome is joint. Enumerate paired signs and correct across all nine dataset-method contrasts per outcome by Holm.",
+  "metrics": [
+    "joint",
+    "accuracy",
+    "goodput",
+    "jain",
+    "energy",
+    "idle",
+    "miss"
+  ],
+  "sources": {
+    "extended/replay.py": "fbfeba83d5c7ab98f89d96dcc549c95ac910a673fe19c6a85a15acf5465314c0",
+    "safety/trial.py": "cce05f544636e3dae184cea463418d59b5c0ba94f10d4dec9f26017cef0400f3",
+    "ageaudit.py": "4c1cd02e8864417b7b2e823ef14f97fe41d0279fb5e1bcd24765a329b9b4bca8"
+  }
+}

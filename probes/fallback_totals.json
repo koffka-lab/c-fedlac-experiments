@@ -1,0 +1,193 @@
+{
+  "cnn": {
+    "rounds_checked": 61200,
+    "C-FedLAC": {
+      "fallbacks": 0,
+      "age_only": 0,
+      "idle": 0,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "ELCS": {
+      "fallbacks": 2765,
+      "age_only": 2765,
+      "idle": 2403,
+      "trapped_rounds": 2403,
+      "trapped_runs": 27,
+      "onset_counts": {
+        "12": 27
+      }
+    },
+    "FedCS": {
+      "fallbacks": 2141,
+      "age_only": 2141,
+      "idle": 1335,
+      "trapped_rounds": 1334,
+      "trapped_runs": 15,
+      "onset_counts": {
+        "12": 14,
+        "13": 1
+      }
+    },
+    "FedCSGreedy": {
+      "fallbacks": 2895,
+      "age_only": 2895,
+      "idle": 2670,
+      "trapped_rounds": 2669,
+      "trapped_runs": 30,
+      "onset_counts": {
+        "12": 29,
+        "13": 1
+      }
+    },
+    "FedPPO": {
+      "fallbacks": 314,
+      "age_only": 299,
+      "idle": 2,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "FedPPOSource": {
+      "fallbacks": 334,
+      "age_only": 323,
+      "idle": 2,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "Hermes": {
+      "fallbacks": 1373,
+      "age_only": 1368,
+      "idle": 239,
+      "trapped_rounds": 222,
+      "trapped_runs": 4,
+      "onset_counts": {
+        "45": 2,
+        "46": 2
+      }
+    },
+    "Hu": {
+      "fallbacks": 2688,
+      "age_only": 2688,
+      "idle": 2343,
+      "trapped_rounds": 2339,
+      "trapped_runs": 27,
+      "onset_counts": {
+        "12": 25,
+        "44": 2
+      }
+    },
+    "HuStream": {
+      "fallbacks": 328,
+      "age_only": 326,
+      "idle": 60,
+      "trapped_rounds": 57,
+      "trapped_runs": 1,
+      "onset_counts": {
+        "44": 1
+      }
+    },
+    "MaxAge": {
+      "fallbacks": 20,
+      "age_only": 0,
+      "idle": 13,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "NoDual": {
+      "fallbacks": 0,
+      "age_only": 0,
+      "idle": 0,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "Oort": {
+      "fallbacks": 633,
+      "age_only": 633,
+      "idle": 61,
+      "trapped_rounds": 55,
+      "trapped_runs": 1,
+      "onset_counts": {
+        "46": 1
+      }
+    },
+    "OortSource": {
+      "fallbacks": 693,
+      "age_only": 691,
+      "idle": 63,
+      "trapped_rounds": 57,
+      "trapped_runs": 1,
+      "onset_counts": {
+        "44": 1
+      }
+    },
+    "PPO-L": {
+      "fallbacks": 1,
+      "age_only": 0,
+      "idle": 0,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "Random": {
+      "fallbacks": 234,
+      "age_only": 209,
+      "idle": 3,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "Rotation": {
+      "fallbacks": 18,
+      "age_only": 0,
+      "idle": 8,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "UniformMenu": {
+      "fallbacks": 0,
+      "age_only": 0,
+      "idle": 0,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    }
+  },
+  "repair": {
+    "rounds_checked": 10800,
+    "C-FedLAC": {
+      "fallbacks": 17,
+      "age_only": 0,
+      "idle": 16,
+      "trapped_rounds": 0,
+      "trapped_runs": 0,
+      "onset_counts": {}
+    },
+    "ELCS": {
+      "fallbacks": 81,
+      "age_only": 53,
+      "idle": 71,
+      "trapped_rounds": 55,
+      "trapped_runs": 1,
+      "onset_counts": {
+        "46": 1
+      }
+    },
+    "FedCSGreedy": {
+      "fallbacks": 141,
+      "age_only": 106,
+      "idle": 141,
+      "trapped_rounds": 110,
+      "trapped_runs": 2,
+      "onset_counts": {
+        "45": 1,
+        "47": 1
+      }
+    }
+  }
+}
