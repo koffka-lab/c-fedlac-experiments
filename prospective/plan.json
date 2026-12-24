@@ -1,0 +1,122 @@
+{
+  "datasets": [
+    "c10",
+    "c100",
+    "tiny"
+  ],
+  "seeds": [
+    33101,
+    33102,
+    33103,
+    33104,
+    33105,
+    33106,
+    33107,
+    33108,
+    33109,
+    33110,
+    33111,
+    33112,
+    33113,
+    33114,
+    33115,
+    33116
+  ],
+  "rounds": 100,
+  "clients": 50,
+  "k": 6,
+  "budget": 3.75,
+  "heldout_digest": "6655a80e38736d99b23d50dcb24d6ace706f4d9f464dc10b9d485525965c0381",
+  "modes": {
+    "warm": [
+      "ELCS/strict",
+      "ELCS/one",
+      "ELCS/ahead",
+      "ELCS/waive",
+      "FedCSGreedy/strict",
+      "FedCSGreedy/one",
+      "FedCSGreedy/ahead",
+      "FedCSGreedy/waive",
+      "C-FedLAC/strict",
+      "C-FedLAC/one",
+      "C-FedLAC/ahead",
+      "C-FedLAC/waive",
+      "Feedback/strict",
+      "Static4/strict",
+      "Init4/strict",
+      "Fixed6/strict",
+      "NoDual/strict",
+      "MaxAge/strict",
+      "Random/strict",
+      "Rotation/strict",
+      "Feedback/ahead",
+      "Static4/ahead"
+    ],
+    "cold": [
+      "ELCS/strict",
+      "ELCS/ahead",
+      "FedCSGreedy/strict",
+      "FedCSGreedy/ahead",
+      "C-FedLAC/strict",
+      "Feedback/strict",
+      "Static4/strict"
+    ],
+    "sample": [
+      "ELCS/strict",
+      "ELCS/ahead",
+      "FedCSGreedy/strict",
+      "FedCSGreedy/ahead",
+      "C-FedLAC/strict",
+      "Feedback/strict",
+      "Static4/strict"
+    ],
+    "5g": [
+      "ELCS/strict",
+      "ELCS/ahead",
+      "FedCSGreedy/strict",
+      "FedCSGreedy/ahead",
+      "C-FedLAC/strict",
+      "Feedback/strict",
+      "Static4/strict"
+    ]
+  },
+  "primary_contrasts": [
+    [
+      "ELCS/ahead",
+      "ELCS/strict",
+      "joint"
+    ],
+    [
+      "FedCSGreedy/ahead",
+      "FedCSGreedy/strict",
+      "joint"
+    ],
+    [
+      "C-FedLAC/ahead",
+      "C-FedLAC/strict",
+      "joint"
+    ],
+    [
+      "Feedback/strict",
+      "C-FedLAC/strict",
+      "cap"
+    ],
+    [
+      "Feedback/strict",
+      "NoDual/strict",
+      "cap"
+    ],
+    [
+      "Feedback/strict",
+      "Static4/strict",
+      "cap"
+    ],
+    [
+      "Feedback/strict",
+      "Fixed6/strict",
+      "cap"
+    ]
+  ],
+  "inference": "One family of 21 two-sided exact paired discordance tests, Holm at 0.05 across all tasks and primary contrasts on warm. Other modes, contrasts, accuracy, Jain, energy per delivery, waiting tails, failure timing and substitution counts are descriptive. Reused traces, paired seeds across tasks. No sample-size extension.",
+  "design": "Unchanged CNN, splits, fixed effort, costs, age and physical screens. Warm LTE uses random contiguous 80% windows, 101 consecutive block means, first for forecast only. Cold changes only initial prior to 4 Mbps/MHz. Sample and 5g use 101 consecutive raw observations at random offsets, first for forecast only. No reassignment. Previously unused 5G portion of same study, no price recalibration. Predicted zero floored at 1 bps/MHz, actual zero is a miss with transmitter timeout at deadline. Select 50 distinct runs per seed. Price 4 fixed from earlier LTE tuning, Init4 is NoDual with matched initial energy weight. Primary age control tests prospective smallest number of oldest-for-youngest substitutions on an otherwise admissible dispatch to preserve relaxed strict continuation. If no screened alternative is found keep original strict action. One checks one future round, ahead checks all remaining, waive removes only the backup age veto. Hold all physical checks fixed. Inactive actor gradient for overridden choices."
+}
