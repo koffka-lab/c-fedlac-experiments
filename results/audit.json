@@ -1,0 +1,35 @@
+{
+  "absolute_tolerance": 1e-10,
+  "counts": {
+    "dispatches": 1655233,
+    "five": 1656,
+    "hard": 2727,
+    "idle_rounds": 42967,
+    "joint": 1351,
+    "missed_rounds": 2924,
+    "rounds": 324000,
+    "service": 2297,
+    "successful_updates": 1650011,
+    "trajectories": 3240,
+    "violations_credit": 0,
+    "violations_energy": 0,
+    "violations_excess": 1,
+    "violations_exposure": 1547,
+    "violations_traffic": 36
+  },
+  "detected_mutations": [
+    "traffic",
+    "excess",
+    "energy",
+    "exposure",
+    "credit",
+    "jain",
+    "success_bits",
+    "joint",
+    "duplicate_key"
+  ],
+  "protocol_sha256": "e23958a3f5dd9a8c6e29fc6048d83d5144daab29b6f36bcfd9906163badd4c99",
+  "rounds_per_trajectory": 100,
+  "scope": "Network and accounting replay conditional on recorded dispatches and epochs. No re-training, action ranking, adaptive margin reconstruction or test score validation.",
+  "status": "PASS"
+}

@@ -1,0 +1,70 @@
+{
+  "datasets": [
+    "c10",
+    "c100",
+    "tiny"
+  ],
+  "seeds": [
+    7101,
+    7102,
+    7103,
+    7104,
+    7105,
+    7106,
+    7107,
+    7108,
+    7109,
+    7110,
+    7111,
+    7112
+  ],
+  "scenarios": [
+    "nominal",
+    "exact",
+    "tight",
+    "shock",
+    "overload",
+    "matched"
+  ],
+  "methods": [
+    "C-FedLAC",
+    "PPO-L",
+    "FedPPO",
+    "Hu",
+    "ELCS",
+    "Hermes",
+    "FedCS",
+    "Oort",
+    "Random",
+    "Rotation",
+    "MaxAge",
+    "UniformMenu",
+    "NoGuard",
+    "NoAge",
+    "NoDual"
+  ],
+  "rounds": 100,
+  "primary": "nominal",
+  "baselines": [
+    "PPO-L",
+    "FedPPO",
+    "Hu",
+    "ELCS",
+    "Hermes",
+    "FedCS",
+    "Oort",
+    "Random",
+    "Rotation",
+    "MaxAge",
+    "UniformMenu"
+  ],
+  "measures": [
+    "joint",
+    "accuracy",
+    "jain",
+    "miss",
+    "energy",
+    "goodput"
+  ],
+  "test": "Two-sided paired sign flips of mean seed differences, Holm across eleven baselines per dataset and outcome. Joint is primary. All other outcomes secondary. No scalar winner."
+}
