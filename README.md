@@ -99,6 +99,11 @@ FedPPO and Hu are testbed adaptations. ELCS and Hermes are mechanism proxies bas
 
 Independent raw-data downloads and re-extraction produced three byte-identical feature files. Re-running the main study on this CPU with five workers after the initial seven-worker run reproduced all 432 intermediate files (216 JSON and 216 trace archives), all 18 consolidated archives and five numerical outputs byte-for-byte. Both packet and continuation checks reproduced exactly on repeat execution. The independent audit accounts for 324,000 main rounds, 1,655,233 client dispatches and 1,650,011 successful returns. The nine negative-control mutations were all detected. These tests establish same-stack reproducibility. A different BLAS library, JPEG decoder, processor or plotting stack may yield numerical or byte-level differences.
 
+## Author declaration in the manuscript
+
+**Generative AI use in manuscript preparation**
+
+None.
 
 ## Sources and attribution
 
