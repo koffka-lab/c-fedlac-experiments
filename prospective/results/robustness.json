@@ -1,0 +1,254 @@
+{
+  "label_swaps": 1376256,
+  "point_estimates": {
+    "5g C-FedLAC/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "5g ELCS/ahead": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "5g ELCS/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "5g FedCSGreedy/ahead": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "5g FedCSGreedy/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "5g Feedback/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "5g Static4/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "cold C-FedLAC/strict": {
+      "cap_passes": 7,
+      "longest_wait_passing": 39,
+      "max_age_passing": 0.3
+    },
+    "cold ELCS/ahead": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "cold ELCS/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "cold FedCSGreedy/ahead": {
+      "cap_passes": 31,
+      "longest_wait_passing": 23,
+      "max_age_passing": 0.3325
+    },
+    "cold FedCSGreedy/strict": {
+      "cap_passes": 14,
+      "longest_wait_passing": 22,
+      "max_age_passing": 0.3225
+    },
+    "cold Feedback/strict": {
+      "cap_passes": 35,
+      "longest_wait_passing": 56,
+      "max_age_passing": 0.415
+    },
+    "cold Static4/strict": {
+      "cap_passes": 30,
+      "longest_wait_passing": 46,
+      "max_age_passing": 0.395
+    },
+    "sample C-FedLAC/strict": {
+      "cap_passes": 4,
+      "longest_wait_passing": 37,
+      "max_age_passing": 0.3
+    },
+    "sample ELCS/ahead": {
+      "cap_passes": 2,
+      "longest_wait_passing": 21,
+      "max_age_passing": 0.31
+    },
+    "sample ELCS/strict": {
+      "cap_passes": 1,
+      "longest_wait_passing": 21,
+      "max_age_passing": 0.31
+    },
+    "sample FedCSGreedy/ahead": {
+      "cap_passes": 32,
+      "longest_wait_passing": 23,
+      "max_age_passing": 0.36
+    },
+    "sample FedCSGreedy/strict": {
+      "cap_passes": 21,
+      "longest_wait_passing": 23,
+      "max_age_passing": 0.3325
+    },
+    "sample Feedback/strict": {
+      "cap_passes": 32,
+      "longest_wait_passing": 49,
+      "max_age_passing": 0.385
+    },
+    "sample Static4/strict": {
+      "cap_passes": 33,
+      "longest_wait_passing": 54,
+      "max_age_passing": 0.345
+    },
+    "warm C-FedLAC/ahead": {
+      "cap_passes": 4,
+      "longest_wait_passing": 31,
+      "max_age_passing": 0.3
+    },
+    "warm C-FedLAC/one": {
+      "cap_passes": 4,
+      "longest_wait_passing": 31,
+      "max_age_passing": 0.3
+    },
+    "warm C-FedLAC/strict": {
+      "cap_passes": 4,
+      "longest_wait_passing": 31,
+      "max_age_passing": 0.3
+    },
+    "warm C-FedLAC/waive": {
+      "cap_passes": 4,
+      "longest_wait_passing": 31,
+      "max_age_passing": 0.3
+    },
+    "warm ELCS/ahead": {
+      "cap_passes": 2,
+      "longest_wait_passing": 21,
+      "max_age_passing": 0.405
+    },
+    "warm ELCS/one": {
+      "cap_passes": 1,
+      "longest_wait_passing": 21,
+      "max_age_passing": 0.3
+    },
+    "warm ELCS/strict": {
+      "cap_passes": 1,
+      "longest_wait_passing": 21,
+      "max_age_passing": 0.3
+    },
+    "warm ELCS/waive": {
+      "cap_passes": 3,
+      "longest_wait_passing": 25,
+      "max_age_passing": 1.02
+    },
+    "warm FedCSGreedy/ahead": {
+      "cap_passes": 33,
+      "longest_wait_passing": 23,
+      "max_age_passing": 0.3275
+    },
+    "warm FedCSGreedy/one": {
+      "cap_passes": 24,
+      "longest_wait_passing": 23,
+      "max_age_passing": 0.3275
+    },
+    "warm FedCSGreedy/strict": {
+      "cap_passes": 13,
+      "longest_wait_passing": 22,
+      "max_age_passing": 0.3275
+    },
+    "warm FedCSGreedy/waive": {
+      "cap_passes": 37,
+      "longest_wait_passing": 24,
+      "max_age_passing": 0.995
+    },
+    "warm Feedback/ahead": {
+      "cap_passes": 34,
+      "longest_wait_passing": 44,
+      "max_age_passing": 0.415
+    },
+    "warm Feedback/strict": {
+      "cap_passes": 34,
+      "longest_wait_passing": 44,
+      "max_age_passing": 0.415
+    },
+    "warm Fixed6/strict": {
+      "cap_passes": 34,
+      "longest_wait_passing": 58,
+      "max_age_passing": 0.53
+    },
+    "warm Init4/strict": {
+      "cap_passes": 31,
+      "longest_wait_passing": 52,
+      "max_age_passing": 0.3375
+    },
+    "warm MaxAge/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "warm NoDual/strict": {
+      "cap_passes": 4,
+      "longest_wait_passing": 31,
+      "max_age_passing": 0.3
+    },
+    "warm Random/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "warm Rotation/strict": {
+      "cap_passes": 0,
+      "longest_wait_passing": null,
+      "max_age_passing": null
+    },
+    "warm Static4/ahead": {
+      "cap_passes": 35,
+      "longest_wait_passing": 52,
+      "max_age_passing": 0.3375
+    },
+    "warm Static4/strict": {
+      "cap_passes": 31,
+      "longest_wait_passing": 52,
+      "max_age_passing": 0.3375
+    }
+  },
+  "radio": {
+    "5g": {
+      "client_slots": 80000,
+      "median_mbps": 63.82290526315788,
+      "p05_mbps": 0.0,
+      "segments": 800,
+      "unique_sources": 118,
+      "zero_slots": 9015
+    },
+    "cold": {
+      "client_slots": 80000,
+      "median_mbps": 45.52935000000001,
+      "p05_mbps": 31.253171144654086,
+      "segments": 800,
+      "unique_sources": 72,
+      "zero_slots": 0
+    },
+    "sample": {
+      "client_slots": 80000,
+      "median_mbps": 45.6504,
+      "p05_mbps": 30.856528000000008,
+      "segments": 800,
+      "unique_sources": 72,
+      "zero_slots": 13
+    },
+    "warm": {
+      "client_slots": 80000,
+      "median_mbps": 45.52935000000001,
+      "p05_mbps": 31.253171144654086,
+      "segments": 800,
+      "unique_sources": 72,
+      "zero_slots": 0
+    }
+  }
+}

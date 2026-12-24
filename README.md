@@ -2,7 +2,21 @@
 
 Research package for **When can wireless federated learning meet its service budgets? Client scheduling, fairness and the limits of one-round admission** by Koffka Khan, The University of the West Indies.
 
-## Results and reproduction
+## Prospective study and service audit
+
+[All comparison decisions](prospective/Comparisons.md) · [New protocol](prospective/plan.json) · [21 paired tests](prospective/results/paired.csv) · [Data and commands](prospective/README.md) · [Verification record](prospective/verification.json)
+
+Among 416 histories that failed the strict age test at their original request cap, just 35 still failed with a cap of ten at those same states. Of the 416, a forecast-based oldest-first continuation met the base contract in 294. An offline calculation using realized service errors supplied feasible schedules in another 31. The remaining 91 had already missed an upload. These are selected histories, not an estimate of prospective success. See [the full classification](limits/README.md).
+
+In a separate prospective test on 16 seeds per task, changing dispatches before the age limit became unattainable raised joint service passes from 18 to 46 of 48 cases for the ELCS proxy and from 17 to 42 for greedy FedCS. C-FedLAC passed all 48 with or without this change. The stricter tally requiring zero per-round age breaches was 43, 40 and 48 under the intervention. If only the mean matters, waiving the age veto on the fallback gave 48 passes for all three rankings.
+
+With the additional 3.75 J average limit, Feedback and Fixed6 each passed 34 of 48, Static4 passed 31, and C-FedLAC and NoDual passed four each. The initialized actor matched Static4 in every warm LTE pair. Holm correction across all 21 primary comparisons left six significant contrasts. The 48 counts are descriptive totals because tasks share radio seeds. [Channel sensitivities and energy per delivery](prospective/results/summary.csv) and [historical multiple-testing adjustments](outcomes/README.md) report the other outcomes.
+
+All seven tested policies failed on the previously unused 5G windows. Even if each client used the whole channel on its own, the resulting lower bound on the mean age charge ranged from 0.3825 to 0.8893 against a limit of 0.30. This finding concerns these specific windows and model assumptions. The [additional physical checks](prospective/results/outages.csv) were conducted after observing the sensitivity results.
+
+The [historical audit](outcomes/adjusted.csv) places the within-task results below in context. In the 17-policy LTE experiment, no base joint difference among the 11 principal comparisons reached significance after adjustment across all three tasks. Joint service, classification accuracy, the reward and individual waits are different criteria.
+
+## Earlier experiments and results
 
 [New experiments and commands](horizon/README.md) · [Baseline comparisons](extended/Comparisons.md) · [Age audit](age/summary.json) · [Service recovery](age/recovery.csv) · [Score comparisons](score/reward.csv)
 
@@ -12,15 +26,16 @@ The [longer study](horizon/results/runs.csv) extends end-to-end training to 400 
 
 ### Rebuild the complete study
 
-Follow the [CPU environment instructions](extended/README.md). Run all three commands from the project root. They cover the initial study, the CNN and price experiments, then the age and longer-horizon studies. Replace verify with full for independent input acquisition and retraining. Use a clean checkout. The scripts leave their temporary directories available for inspection.
+Follow the [CPU environment instructions](extended/README.md). Run all four commands from the project root. They cover the initial study, the CNN and price experiments, the age and longer-horizon studies, and finally the new prospective and service checks. Replace verify with full for independent input acquisition and retraining. Use a clean checkout. The scripts leave their temporary directories available for inspection.
 
 ```bash
 bash reproduce.sh verify
 bash extended/run.sh verify
 bash revision.sh verify
+bash prospective/run.sh verify
 ```
 
-The [original public package](https://github.com/koffka-lab/c-fedlac-experiments/tree/9fb3a89810b5c9d99c441f44a0525ffa9df2b261) has 65 files. This revision also includes the earlier extension and the new replication studies. Raw images, third-party selector sources and trace archives are acquired from their original providers. No credentials, local model checkpoints or private research files are needed.
+The [original public package](https://github.com/koffka-lab/c-fedlac-experiments/tree/9fb3a89810b5c9d99c441f44a0525ffa9df2b261) has 65 files. The current release includes all subsequent experiments and audits. Raw images, third-party selector sources and trace archives are acquired from their original providers. No credentials, local model checkpoints or private research files are needed.
 
 ### Initial results
 

@@ -1,0 +1,1587 @@
+{
+  "calibrated_idle_pct_on_age_fail": [
+    40.0,
+    90.0,
+    90.0,
+    97.0,
+    97.0
+  ],
+  "families": [
+    {
+      "across_conditions": 9,
+      "across_tasks": 9,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "accuracy",
+      "reported": 10,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 20,
+      "across_tasks": 20,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "backup",
+      "reported": 20,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 21,
+      "across_tasks": 21,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "energy",
+      "reported": 21,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 2,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "goodput",
+      "reported": 5,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 2,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "idle",
+      "reported": 5,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 24,
+      "across_tasks": 24,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "jain",
+      "reported": 25,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "joint",
+      "reported": 4,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "primary",
+      "metric": "miss",
+      "reported": 0,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 5,
+      "across_tasks": 5,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "accuracy",
+      "reported": 6,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 12,
+      "across_tasks": 12,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "backup",
+      "reported": 12,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 11,
+      "across_tasks": 11,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "energy",
+      "reported": 11,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 1,
+      "across_tasks": 1,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "goodput",
+      "reported": 3,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 1,
+      "across_tasks": 1,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "idle",
+      "reported": 3,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 10,
+      "across_tasks": 10,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "jain",
+      "reported": 10,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 1,
+      "across_tasks": 1,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "joint",
+      "reported": 2,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 15,
+      "family": "sensitivity",
+      "metric": "miss",
+      "reported": 0,
+      "study": "LTE"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 2,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "accuracy",
+      "reported": 2,
+      "study": "age"
+    },
+    {
+      "across_conditions": 4,
+      "across_tasks": 4,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "energy",
+      "reported": 4,
+      "study": "age"
+    },
+    {
+      "across_conditions": 4,
+      "across_tasks": 4,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "goodput",
+      "reported": 4,
+      "study": "age"
+    },
+    {
+      "across_conditions": 4,
+      "across_tasks": 4,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "idle",
+      "reported": 4,
+      "study": "age"
+    },
+    {
+      "across_conditions": 4,
+      "across_tasks": 4,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "jain",
+      "reported": 4,
+      "study": "age"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 2,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "joint",
+      "reported": 2,
+      "study": "age"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "age",
+      "metric": "miss",
+      "reported": 0,
+      "study": "age"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 4,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "accuracy",
+      "reported": 4,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 9,
+      "across_tasks": 13,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "energy",
+      "reported": 13,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "excess_j",
+      "reported": 0,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "goodput",
+      "reported": 10,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 1,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "jain",
+      "reported": 3,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "joint",
+      "reported": 0,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 9,
+      "across_tasks": 9,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "passes",
+      "reported": 13,
+      "study": "budget10.5"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 4,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "accuracy",
+      "reported": 7,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 17,
+      "across_tasks": 18,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "energy",
+      "reported": 18,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 11,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "excess_j",
+      "reported": 12,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 16,
+      "across_tasks": 17,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "goodput",
+      "reported": 17,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "jain",
+      "reported": 9,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 11,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "joint",
+      "reported": 12,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 14,
+      "across_tasks": 18,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "passes",
+      "reported": 18,
+      "study": "budget7.5"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "accuracy",
+      "reported": 3,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 13,
+      "across_tasks": 13,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "energy",
+      "reported": 13,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "excess_j",
+      "reported": 0,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 12,
+      "across_tasks": 17,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "goodput",
+      "reported": 17,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 1,
+      "across_tasks": 5,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "jain",
+      "reported": 5,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "joint",
+      "reported": 0,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 13,
+      "across_tasks": 13,
+      "all_metrics": 0,
+      "contrasts": 18,
+      "family": "pressure",
+      "metric": "passes",
+      "reported": 15,
+      "study": "budget9.0"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "accuracy",
+      "reported": 3,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 5,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "energy",
+      "reported": 6,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "goodput",
+      "reported": 6,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "jain",
+      "reported": 3,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "joint",
+      "reported": 3,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "miss",
+      "reported": 0,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 24,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "accuracy",
+      "reported": 26,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 22,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "energy",
+      "reported": 23,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 25,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "goodput",
+      "reported": 26,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "jain",
+      "reported": 27,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 15,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "joint",
+      "reported": 15,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "miss",
+      "reported": 0,
+      "study": "exact"
+    },
+    {
+      "across_conditions": 1,
+      "across_tasks": 1,
+      "all_metrics": 1,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "accuracy",
+      "reported": 2,
+      "study": "long"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "base_joint",
+      "reported": 0,
+      "study": "long"
+    },
+    {
+      "across_conditions": 8,
+      "across_tasks": 8,
+      "all_metrics": 5,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "energy",
+      "reported": 10,
+      "study": "long"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "goodput",
+      "reported": 0,
+      "study": "long"
+    },
+    {
+      "across_conditions": 9,
+      "across_tasks": 9,
+      "all_metrics": 4,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "jain",
+      "reported": 11,
+      "study": "long"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 2,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "joint",
+      "reported": 4,
+      "study": "long"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "miss",
+      "reported": 0,
+      "study": "long"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "400 rounds",
+      "metric": "testloss",
+      "reported": 2,
+      "study": "long"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "accuracy",
+      "reported": 3,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "energy",
+      "reported": 3,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "goodput",
+      "reported": 3,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "jain",
+      "reported": 3,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "joint",
+      "reported": 3,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "miss",
+      "reported": 0,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 8,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "accuracy",
+      "reported": 12,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 21,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "energy",
+      "reported": 24,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "goodput",
+      "reported": 2,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 26,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "jain",
+      "reported": 26,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "joint",
+      "reported": 2,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "miss",
+      "reported": 0,
+      "study": "matched"
+    },
+    {
+      "across_conditions": 5,
+      "across_tasks": 5,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "accuracy",
+      "reported": 5,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "energy",
+      "reported": 6,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "goodput",
+      "reported": 6,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 5,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "jain",
+      "reported": 5,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "joint",
+      "reported": 3,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "miss",
+      "reported": 0,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 23,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "accuracy",
+      "reported": 23,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 25,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "energy",
+      "reported": 25,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 25,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "goodput",
+      "reported": 26,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 26,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "jain",
+      "reported": 28,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 15,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "joint",
+      "reported": 15,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "miss",
+      "reported": 0,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 25,
+      "across_tasks": 25,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "score",
+      "reported": 26,
+      "study": "nominal"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "accuracy",
+      "reported": 3,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "energy",
+      "reported": 3,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "goodput",
+      "reported": 3,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "jain",
+      "reported": 3,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "joint",
+      "reported": 0,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "miss",
+      "reported": 0,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "accuracy",
+      "reported": 27,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "energy",
+      "reported": 27,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "goodput",
+      "reported": 27,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "jain",
+      "reported": 27,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "joint",
+      "reported": 0,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "miss",
+      "reported": 0,
+      "study": "overload"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 2,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "accuracy",
+      "reported": 3,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 4,
+      "across_tasks": 4,
+      "all_metrics": 3,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "energy",
+      "reported": 4,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "goodput",
+      "reported": 0,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "idle",
+      "reported": 0,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 6,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "jain",
+      "reported": 6,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "joint",
+      "reported": 0,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 6,
+      "family": "repair",
+      "metric": "miss",
+      "reported": 0,
+      "study": "repair"
+    },
+    {
+      "across_conditions": 5,
+      "across_tasks": 5,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "accuracy",
+      "reported": 6,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "energy",
+      "reported": 6,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "goodput",
+      "reported": 6,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "jain",
+      "reported": 3,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "joint",
+      "reported": 0,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 5,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "miss",
+      "reported": 6,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "accuracy",
+      "reported": 7,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 13,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "energy",
+      "reported": 15,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 14,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "goodput",
+      "reported": 15,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "jain",
+      "reported": 27,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "joint",
+      "reported": 0,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "miss",
+      "reported": 8,
+      "study": "shock"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "accuracy",
+      "reported": 4,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "energy",
+      "reported": 6,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "goodput",
+      "reported": 6,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "jain",
+      "reported": 6,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "joint",
+      "reported": 6,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 3,
+      "across_tasks": 3,
+      "all_metrics": 0,
+      "contrasts": 9,
+      "family": "ablations",
+      "metric": "miss",
+      "reported": 3,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 23,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "accuracy",
+      "reported": 25,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 21,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "energy",
+      "reported": 22,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 23,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "goodput",
+      "reported": 24,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 27,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "jain",
+      "reported": 27,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 18,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "joint",
+      "reported": 18,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 33,
+      "family": "main",
+      "metric": "miss",
+      "reported": 0,
+      "study": "tight"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "accuracy",
+      "reported": 0,
+      "study": "transfer"
+    },
+    {
+      "across_conditions": 9,
+      "across_tasks": 9,
+      "all_metrics": 9,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "energy",
+      "reported": 10,
+      "study": "transfer"
+    },
+    {
+      "across_conditions": 6,
+      "across_tasks": 6,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "excess_j",
+      "reported": 6,
+      "study": "transfer"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "goodput",
+      "reported": 0,
+      "study": "transfer"
+    },
+    {
+      "across_conditions": 10,
+      "across_tasks": 10,
+      "all_metrics": 6,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "jain",
+      "reported": 10,
+      "study": "transfer"
+    },
+    {
+      "across_conditions": 2,
+      "across_tasks": 2,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "joint",
+      "reported": 6,
+      "study": "transfer"
+    },
+    {
+      "across_conditions": 0,
+      "across_tasks": 0,
+      "all_metrics": 0,
+      "contrasts": 12,
+      "family": "transfer",
+      "metric": "miss",
+      "reported": 0,
+      "study": "transfer"
+    }
+  ],
+  "long_both_base": {
+    "C-FedLAC": {
+      "C-FedLAC": {
+        "J_per_return": 0.6284288816573785,
+        "J_per_round": 3.770210734820238,
+        "joint": 12
+      },
+      "Feedback": {
+        "J_per_return": 0.5962748195158629,
+        "J_per_round": 3.5769609076880435,
+        "joint": 26
+      },
+      "n": 26
+    },
+    "Calibrated": {
+      "Calibrated": {
+        "J_per_return": 0.5905236285819434,
+        "J_per_round": 3.540927307884478,
+        "joint": 20
+      },
+      "Feedback": {
+        "J_per_return": 0.5978628179484764,
+        "J_per_round": 3.586280113463936,
+        "joint": 20
+      },
+      "n": 20
+    },
+    "Fixed6": {
+      "Feedback": {
+        "J_per_return": 0.5950651288646881,
+        "J_per_round": 3.570390773188129,
+        "joint": 20
+      },
+      "Fixed6": {
+        "J_per_return": 0.5820766046682345,
+        "J_per_round": 3.490276840741901,
+        "joint": 18
+      },
+      "n": 20
+    },
+    "Rotation": {
+      "Feedback": {
+        "J_per_return": 0.5980925987361603,
+        "J_per_round": 3.5878079766685413,
+        "joint": 24
+      },
+      "Rotation": {
+        "J_per_return": 0.7294266138630596,
+        "J_per_round": 4.370177200307055,
+        "joint": 0
+      },
+      "n": 24
+    }
+  },
+  "timing": {
+    "LTE": {
+      "blocks": [
+        {
+          "block": 1,
+          "lost": 26,
+          "ordinal": 1,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 1,
+          "lost": 2,
+          "ordinal": 5,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 9,
+          "lost": 1,
+          "ordinal": 5,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 39,
+          "lost": 5,
+          "ordinal": 8,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 4,
+          "lost": 1,
+          "ordinal": 5,
+          "source": "throughput/walking/lte/lateral.list"
+        }
+      ],
+      "first_round": 28,
+      "lost": 35,
+      "sources": 4,
+      "switch": 0
+    },
+    "age": {
+      "blocks": [
+        {
+          "block": 41,
+          "lost": 2,
+          "ordinal": 8,
+          "source": "throughput/driving/lte/throughput.list"
+        }
+      ],
+      "first_round": 0,
+      "lost": 2,
+      "sources": 1,
+      "switch": 0
+    },
+    "long": {
+      "blocks": [
+        {
+          "block": 1,
+          "lost": 9,
+          "ordinal": 1,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 1,
+          "lost": 14,
+          "ordinal": 5,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 39,
+          "lost": 8,
+          "ordinal": 8,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 41,
+          "lost": 1,
+          "ordinal": 8,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 86,
+          "lost": 2,
+          "ordinal": 8,
+          "source": "throughput/driving/lte/throughput.list"
+        }
+      ],
+      "first_round": 2,
+      "lost": 34,
+      "sources": 3,
+      "switch": 21
+    },
+    "repair": {
+      "blocks": [
+        {
+          "block": 1,
+          "lost": 1,
+          "ordinal": 1,
+          "source": "throughput/driving/lte/throughput.list"
+        }
+      ],
+      "first_round": 1,
+      "lost": 1,
+      "sources": 1,
+      "switch": 0
+    },
+    "transfer": {
+      "blocks": [
+        {
+          "block": 1,
+          "lost": 4,
+          "ordinal": 1,
+          "source": "throughput/driving/lte/throughput.list"
+        },
+        {
+          "block": 39,
+          "lost": 2,
+          "ordinal": 8,
+          "source": "throughput/driving/lte/throughput.list"
+        }
+      ],
+      "first_round": 4,
+      "lost": 6,
+      "sources": 2,
+      "switch": 0
+    }
+  },
+  "warning": {
+    "NoAge": 180,
+    "max_best_total": 18.0725,
+    "median_best_total": 2.29,
+    "n": 416
+  }
+}

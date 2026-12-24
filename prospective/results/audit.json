@@ -1,0 +1,15 @@
+{
+  "actions": 244,
+  "alarms": 291,
+  "attempts": 913464,
+  "cap": 575,
+  "delivered": 913417,
+  "initialized_matches": 48,
+  "joint": 1416,
+  "overdue": 47,
+  "primary_tests": 21,
+  "rounds": 206400,
+  "runs": 2064,
+  "significant": 6,
+  "swaps": 568
+}

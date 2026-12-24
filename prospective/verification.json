@@ -1,0 +1,200 @@
+{
+  "additional_service_tests": {
+    "nature": "post hoc service-only assessment, no CNN retraining",
+    "status": "verified",
+    "unaveraged_rate_replays": 192
+  },
+  "historical": {
+    "additional_checks": {
+      "age_classifier_rechecks": 36,
+      "allocation_frontier_rows": 4800,
+      "alternate_pricing_replays": 720,
+      "gradient_trials": 216,
+      "historical_warning_histories": 2088,
+      "replayed_recovery_controls": 6,
+      "replayed_streaming_controls": 12
+    },
+    "commands": {
+      "additional": [
+        "cd calc",
+        "( python -m extended.native_gradient > ../grad.json && cmp ../grad.json ../package/extended/gradient_check.json && python ageaudit.py --rerun-head && python agerecovery.py ) > ../support.log 2>&1 &",
+        "p1=$!",
+        "( python -m extended.lit_resource --verify ) > ../stream1.log 2>&1 &",
+        "p2=$!",
+        "( python -m extended.lit_direct --verify ) > ../stream2.log 2>&1 &",
+        "p3=$!",
+        "( python -m extended.lit_direct_fresh --verify ) > ../stream3.log 2>&1 &",
+        "p4=$!",
+        "(cd ../package && bash reproduce.sh verify && bash extended/run.sh verify && bash revision.sh verify) > ../recheck.log 2>&1 &",
+        "p5=$!",
+        "status=0",
+        "for i in $p1 $p2 $p3 $p4 $p5 ; do wait \"$i\" || status=1 ; done",
+        "exit $status"
+      ],
+      "prepare": [
+        "cd calc",
+        "cd ../prep/calc",
+        "python prepare.py --workers 5",
+        "python -m extended.images",
+        "for image in ../data/*.npz ../data/*_rgb.npy; do cmp \"$image\" \"../../data/${image##*/}\"; done"
+      ],
+      "run1": [
+        "cd calc",
+        "python experiment.py --workers 5",
+        "python analyse.py",
+        "python audit.py --published",
+        "python frontier.py",
+        "python head.py --workers 5",
+        "python head_diagnostic.py",
+        "python viability.py --workers 5",
+        "python tables.py",
+        "python outcomes.py",
+        "python plots.py"
+      ],
+      "run2": [
+        "cd calc",
+        "python -m extended.replay --workers 5",
+        "python -m extended.pressure --workers 5",
+        "python -m extended.tuning --workers 5",
+        "python -m extended.repair --workers 5",
+        "python -m extended.transfer --workers 5",
+        "python -m extended.check_prices --jobs ../price_jobs --tuned ../tuned_jobs --workers 5 > ../prices.json",
+        "cmp ../prices.json ../package/extended/price_audit.json",
+        "(cd ../package && python -m extended.audit_results --jobs ..)",
+        "python -m extended.summary --parent ..",
+        "python -m extended.bridge --parent ..",
+        "python -m extended.service --parent ..",
+        "python -m extended.report",
+        "python -m extended.charts",
+        "cmp extended/Comparisons.md ../package/extended/Comparisons.md",
+        "diff -rq extended/results ../package/extended/results"
+      ],
+      "run3": [
+        "cd calc",
+        "python -m horizon.run --workers 5",
+        "python -m horizon.report --jobs ../horizon_jobs",
+        "python -m safety.run --workers 7",
+        "python -m safety.report --jobs ../safety_jobs"
+      ]
+    },
+    "counting": "Simulation calls by study including calibration. Repeated controls reused within a study and additional validation calls excluded. Several policies share random seeds and may yield identical outcomes. Totals measure execution volume only.",
+    "env": [
+      "export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 BLIS_NUM_THREADS=1",
+      "export CUDA_VISIBLE_DEVICES=\"\"",
+      "export CFLAC_RADIO=$(realpath ../rtmp/nuwins-*.zip)",
+      "export PYTHONUNBUFFERED=1",
+      "export CFEDLAC_SOURCE_CACHE=$(realpath ../sources)"
+    ],
+    "exact_matches": {
+      "archive_members_vs_fresh_jobs": {
+        "extended/results": 384,
+        "horizon/results": 144,
+        "safety/results": 72
+      },
+      "base_figures": {
+        "matched_files": 4,
+        "sha256_of_concatenated_sorted_sha256sum_lines": "d83787c2c2173606ce27045ed9b1a9ec0773f2b0de2c3f1d1612ceaf05155b77"
+      },
+      "base_outputs_excluding_replay_metadata": {
+        "matched_files": 35,
+        "sha256_of_concatenated_sorted_sha256sum_lines": "24e8a0d0eff3ecb3e3f66571fe7d8ecce7694e3f02b61c3a4af6b1b181860dfd"
+      },
+      "extended_results": {
+        "matched_files": 44,
+        "sha256_of_concatenated_sorted_sha256sum_lines": "9bcca15d8227819b5dd4c0aa91cd7adb2df09b964da87bf3bf12f23708ba56d6"
+      },
+      "input_archives_and_arrays_sha256": {
+        "c10.npz": "17fc46c9601eb899e26b64b806952d859ce63488859a7bebbb4e301a1514b6d7",
+        "c100.npz": "6c11fe525b42f4d9e3d32a7f7d068b463e252d7957724022f54d9398ac438424",
+        "c100_rgb.npy": "61d79d34fd40733a9032acb0d984e76c8c92eae996240f859b7315f9b2fdfddf",
+        "c10_rgb.npy": "2adb3abdf910cdddb5001408ebe75ca622b1111f8e8a294632a743db36bd4bfe",
+        "cifar-10-python.tar.gz": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+        "cifar-100-python.tar.gz": "85cd44d02ba6437773c5bbd22e183051d648de2e7d6b014e1ef29b855ba677a7",
+        "tiny-imagenet-200.zip": "6198c8ae015e2b3e007c7841da39ec069199b9aa3bfa943a462022fe5e43c821",
+        "tiny.npz": "4578fb7fa728240f2fdd9356d9b939dc960658e86ea9fdf2fedd5205e66b584c",
+        "tiny_rgb.npy": "9c7b3d50a9b15a082e17b85a3ea4960b4df90ee01520b36ac4a80ab7e58bd730"
+      }
+    },
+    "prior_public_sha256sums_sha256": "3d17a87dcbb0e9d6cdf1735a5246ba1d38f6321dcda8617e30b646e64f8329fb",
+    "ran_trajectories_by_stage": {
+      "CNN over LTE": 612,
+      "classifier bytes": 540,
+      "cyclic continuation": 612,
+      "fixed-feature calibration and held-out constants": 216,
+      "fixed-feature pricing": 504,
+      "four-slot reservation": 108,
+      "longer horizon calibration and test": 288,
+      "main fixed features": 3240,
+      "new LTE price arms": 108,
+      "selected recoveries": 6,
+      "streaming actor": 12,
+      "streaming holdout": 48,
+      "streaming initial": 36,
+      "strict and relaxed fallback": 216
+    },
+    "ran_trajectories_total": 6546,
+    "runtime": {
+      "dependencies": {
+        "Pillow": "13.0.0",
+        "matplotlib": "3.10.8",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "torch": "2.10.0+cpu"
+      },
+      "device": "CPU",
+      "python": "3.12.16",
+      "threads_per_worker": 1
+    },
+    "scope": "Historical CPU rerun only. Same seeds and numerical stack. Existing pinned archives, cached images and verified selector modules were used offline. Input tensors were also rebuilt once from those archives in a separate working directory and compared byte for byte. No independent data collection or cross-platform claim.",
+    "status": "PASS",
+    "workflow": "Commands grouped by stage. calc contains a clean copy of the historical source code, plus frozen reference results for scripts in comparison mode. package is the untouched historical replication tree. prep/calc contains the preprocessing code. Data, sources and radio caches sit beside the code directories. The setup loads local caches and limits library threads to one."
+  },
+  "inputs": "Prior pinned archives in the CPU workspace. Image arrays rebuilt from source files. Distribution websites need not be reached for cached-input replay.",
+  "limitations": "No cross-platform or hardware certification. Auxiliary audits share source measurements and some simulator functions. Aggregate task counts reuse seed assignments.",
+  "prospective": {
+    "actions": 244,
+    "alarms": 291,
+    "attempts": 913464,
+    "cap": 575,
+    "delivered": 913417,
+    "initialized_matches": 48,
+    "joint": 1416,
+    "overdue": 47,
+    "primary_tests": 21,
+    "rounds": 206400,
+    "runs": 2064,
+    "significant": 6,
+    "swaps": 568
+  },
+  "protocol_commit": "dcabb3a1447beba3a94ae8e9de077f0bc3c960c4",
+  "plan_provenance": {
+    "reference": "Reissued copy of the original plan. The commit date records republication.",
+    "original_snapshot_utc": "2026-12-23T23:27:50Z",
+    "path": "prospective/plan.json",
+    "sha256": "bcb7b5b6cefbbf04e85e64f0795ea2f90d3fe8ac8603482dc72192deda8565fa"
+  },
+  "repeated": {
+    "checks": [
+      "round arrays",
+      "metrics",
+      "model and trace hashes"
+    ],
+    "coverage": "first seed for every task, method and mode. All 2064 trajectories independently checked for service accounting.",
+    "identical_runs": 129,
+    "radio_modes": 4,
+    "seed": 33101,
+    "tasks": 3
+  },
+  "scope": "CPU replication of the historical studies plus all prospective experiments. Counts are study rows, not independent observations.",
+  "warning_reanalysis": {
+    "classifier_training_replays": 36,
+    "deployment_note": "Offline witnesses know each realized service error and establish feasibility only.",
+    "first_warnings": 416,
+    "forecast_recoveries": 294,
+    "histories": 2088,
+    "offline_only_witnesses": 31,
+    "past_miss": 91,
+    "suffix_trials": 1248
+  }
+}
