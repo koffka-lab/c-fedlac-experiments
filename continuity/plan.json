@@ -1,0 +1,50 @@
+{
+  "aim": "Additional 400-round test with uninterrupted LTE windows after the initial evaluation. No changes to the original 21-test family.",
+  "seeds": [
+    47101,
+    47102,
+    47103,
+    47104,
+    47105,
+    47106,
+    47107,
+    47108,
+    47109,
+    47110,
+    47111,
+    47112
+  ],
+  "datasets": [
+    "c10",
+    "c100",
+    "tiny"
+  ],
+  "rounds": 400,
+  "clients": 50,
+  "arms": [
+    "ELCS/strict",
+    "ELCS/one",
+    "ELCS/ahead",
+    "ELCS/waive",
+    "FedCSGreedy/strict",
+    "FedCSGreedy/one",
+    "FedCSGreedy/ahead",
+    "FedCSGreedy/waive",
+    "C-FedLAC/strict",
+    "Static4/strict",
+    "Feedback/strict",
+    "MaxAge/strict"
+  ],
+  "design": "Choose one contiguous 401-sample window per walking run (26) and one in each of two or three equal consecutive segments per driving run (four randomly chosen driving runs supply three). Permute client assignment. Observe the first sample and execute on the remaining 400 with the preceding measurement as forecast. No wrap, smoothing or reassignment. Across seeds some source observations recur. The image tasks reuse the radio seed. No new channel collection. Keep the CNN and shared simulation frozen, set the horizon and learning rate schedule to 400. At least 2000 returns, original five means and zero misses define joint attainment. The added energy limit remains 3.75 J on average. No retuning.",
+  "inference": "Separate secondary family of 18 two-sided conditional exact paired tests with one Holm adjustment, alpha 0.05. For each ranking (ELCS proxy and greedy FedCS), compare Ahead vs One and Ahead vs Waive on the stricter outcome of joint attainment with no slot exceeding age 0.30, including idle slots. For feedback vs C-FedLAC and vs Static4 use joint attainment including the 3.75 J limit. Three datasets, 12 paired seeds per task. Other comparisons descriptive. Report matched base outcomes, training volume, end accuracy, waiting tails, energy per return and a fixed-schedule +/-10 percent sensitivity in variable client power with a battery and service audit.",
+  "frozen": {
+    "experiment.py": "e616174fa3c8f80beacdf10b67096391650e03be0a2cf2b432c2ff8478f8ba75",
+    "prospective/sim.py": "53566eeaf92be93018602782348ec6441d13e7ab6822d221546741105da10c49",
+    "prospective/design.py": "f8d75bb4107353ae13a56a600f8a7c601349425eccdfd0e7f221ce0562f90e76",
+    "extended/net.py": "f33688aea61d385ff56d94cd01a14bb44c90e3454afcbc62d5af7dbb6c4e2bca",
+    "extended/pressure.py": "2f4570ac1ac92c55b77dbeee7fc3198b09c38dc04fa72b4fdc688c830f8aeaa4",
+    "baselines.py": "a223ee5b07af8c7e425197099aca1ee12f2ef2df02cde6504e2d16a8a8e7058a",
+    "extended/native.py": "0691b107ef5610c4cbb56122ba0186006666dd5582d406b8981ae02a29eccd96",
+    "extended/radio.py": "ad195334f17f8d5346f25a98582b5bc64a09ee63374770ddf104391d0dff5034"
+  }
+}
